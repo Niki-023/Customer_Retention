@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Credentials
+.env
+kaggle.json
+
+# Data files
+data/raw/*
+data/processed/*
+
+# OS files
+.DS_Store
+Thumbs.db
